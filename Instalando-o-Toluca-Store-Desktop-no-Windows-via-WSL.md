@@ -1,3 +1,11 @@
+# Instalando o servidor gráfico MobaXterm
+
+[https://mobaxterm.mobatek.net/download.html](https://mobaxterm.mobatek.net/download.html)
+
+Reinicie o Windows.
+
+#
+
 # Instalando o WSL no Windows
 
 Execute como Admnistrador o ***Prompt de Comando***.
@@ -52,3 +60,12 @@ Digite o seguinte comando para baixar o *Toluca Store Desktop* no Ubuntu:
 
 `sudo apt install ./tolucastore-desktop_amd64.deb`
 
+#
+
+# Baixe os atalhos para a área de trabalho do Windows:
+
+[Toluca Store Desktop](https://dl.dropboxusercontent.com/scl/fi/h85lckuu63kgfcc2di9bv/Toluca-Store-Desktop.moba?rlkey=hm4mm1jwkm0kwaj4bmojplh2x&dl=1)
+
+[Toluca Store PDV](https://dl.dropboxusercontent.com/scl/fi/4kj76yd9kp65k31mx3z07/Toluca-Store-PDV.moba?rlkey=ahrs8ow2wz0whcdhofm8k44xr&dl=1)
+
+[Toluca Store Bot](https://www.dropbox.com/scl/fi/kyw9o3jhsnl3qxvtk6g7n/Toluca-Store-Bot.moba?rlkey=jbfb8sz9f2qy2yz3p4i232u9g&dl=1)
